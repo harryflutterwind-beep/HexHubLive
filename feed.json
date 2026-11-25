@@ -1,6 +1,54 @@
 {
   "entries": [
     {
+  "tab": "news",
+  "tagColor": "#8CEBFF",
+  "tagStyle": "gradient:#49A5FF #A88BFF #E596FF #70E6ED",
+  "tagBackgroundStyle": "gradient:#0A1732 #1B1744 #2E143E",
+  "date": "2026-11-25",
+  "action": "news",
+  "actionTitle": "Read Update",
+  "tag": "HEXATTACK3D V7 / JRMC UPGRADES",
+  "title": "HexAttack3D v7 — Opaque Player Clones & JRMCTech Upgrades",
+  "bannerTitle": "SOLID CLONES / NATIVE TECHNIQUE UPGRADES",
+  "summary": "Makes Phantom Step copies opaque and connects Blackhole, Stardust Breaker and Phantom Step to saved JRMC technique upgrades, including matching damage and Ki previews.",
+  "actionSubtitle": "PHANTOM STEP / BLACKHOLE / STARDUST / UPGRADES",
+  "details": [
+    "OPAQUE CLONES — Removes spectral transparency and stippling. Uses the caster’s current synchronized appearance and transformation state with an NPCDBC world-render compatibility path. Retains the blue energy ring and custom 3D explosions.",
+    "NATIVE UPGRADES — Reads saved JRMCTech slot upgrade fields for damage, Ki efficiency, speed and size. Scaling is normalized to preserve existing level-zero balance.",
+    "BLACKHOLE — Upgrade scaling affects travel speed, damage, Ki consumption, gravity radius and rendered effect size.",
+    "STARDUST BREAKER — Upgrade scaling affects projectile speed, damage, Ki consumption, collision area and explosion size.",
+    "PHANTOM STEP — Upgrade scaling affects individual blast speed, damage, Ki consumption, collision area and explosion radius.",
+    "GUI INTEGRATION — Updates technique details and charging damage/Ki previews to use upgraded calculations, with carrier-type multiplier compensation where applicable.",
+    "CAST TIME AND COOLDOWN — Retains the native DBC/JRMC pipeline rather than restoring independent Hex cooldown timers. Server-side native cooldown enforcement remains a verification item.",
+    "DENSITY — Not yet implemented for procedural projectile clashes; no arbitrary damage multiplier added.",
+    "PRESERVED — Existing skill unlocks, four-clone formation, Haki systems and unrelated wishes remain unchanged.",
+    "VALIDATION — Java 8 syntax and patch integrity checks reported passed. Full Forge compilation, live transformation rendering and GUI/combat upgrade comparisons remain unverified."
+  ]
+},
+{
+  "tab": "news",
+  "tagColor": "#8CEBFF",
+  "tagStyle": "gradient:#49A5FF #A88BFF #E596FF #70E6ED",
+  "tagBackgroundStyle": "gradient:#0A1732 #1B1744 #2E143E",
+  "date": "2026-11-25",
+  "action": "news",
+  "actionTitle": "Read Update",
+  "tag": "HEXATTACK3D V6 / PLAYER COPIES",
+  "title": "HexAttack3D v6 — Phantom Step Player Copies & 3D Explosions",
+  "bannerTitle": "PLAYER AFTERIMAGES / CUSTOM 3D EXPLOSIONS",
+  "summary": "Replaces Phantom Step’s generic humanoid afterimages with copies rendered through the caster’s player renderer and introduces procedural 3D impact explosions.",
+  "actionSubtitle": "PHANTOM STEP / JBRA / 3D IMPACTS",
+  "details": [
+    "PLAYER COPIES — Reuses the caster’s player renderer to reproduce DBC hair, skin, racial features, transformation appearance and equipped accessories. Retains a lightweight silhouette fallback.",
+    "FORMATION — Aligns charge and release horizontal placement and uses player bounding-box positioning.",
+    "CUSTOM EXPLOSIONS — Removes fireworksSpark impact particles in favor of expanding energy shells, intersecting shockwave rings and procedural mesh fragments. Visual radius follows the 3.8-block AoE; effects last 20 ticks.",
+    "MULTIPLAYER — FX packets carry the caster entity ID so nearby clients can resolve the released copies. Charging visuals remain local. Client and server must both be updated.",
+    "SOURCE RECOVERY — Corrected patch extraction layout and restored the renderer, FX packet and Phantom Step controller. User confirmed the recovery worked.",
+    "PRESERVED — Four projectiles, existing damage, Ki costs, firing interval and native cooldown integration remain unchanged."
+  ]
+},
+    {
        "tag": "CUSTOM 3D ATTACKS / BLACKHOLE",
       "tagColor": "#8D74FF",
       "tagStyle": "gradient:#30114E #7848FF #2DCDE5 #A178FF #19102E",
