@@ -2,6 +2,31 @@
   "entries": [
     {
   "tab": "news",
+  "tagColor": "#C8A6FF",
+  "tagStyle": "gradient:#7955FF #C58CFF #FFFFFF #55DFFF",
+  "tagBackgroundStyle": "gradient:#100D29 #28143F #142A45",
+  "date": "2026-11-26",
+  "action": "news",
+  "actionTitle": "Read Update",
+  "tag": "HEXATTACK3D / PHANTOM BEAM BLAST",
+  "title": "Phantom Beam Blast & After Image Rotation",
+  "bannerTitle": "PHANTOM BEAMS / DUAL PASSIVE EVASION",
+  "summary": "Introduces Phantom Beam Blast, a clone-based JRMCTech beam barrage with procedural explosions, and allows After Image and After Image Strike to alternate when both are learned.",
+  "actionSubtitle": "PHANTOM BEAM / AFTER IMAGE / JRMC UPGRADES",
+  "details": [
+    "PHANTOM BEAM BLAST — Four player copies appear during charging and independently fire staggered purple-white beams using the HexAttack3D engine.",
+    "BEAM COLLISION — Server-side collision checks determine beam length and impact locations, followed by individual custom 3D AoE explosions.",
+    "INITIAL BALANCE — Each beam deals 30% of calculated technique damage, up to 120% combined before defenses and other modifiers. Base reach is approximately 35 blocks and explosion radius is 3.8 blocks. Minimum full-charge Ki is 15,000 with a 20% base minimum pool cost.",
+    "JRMCTECH — Uses the native Wave carrier (type 0). Damage, Ki efficiency, speed (beam reach) and size upgrades are integrated; native cast time and cooldown are retained. Density remains pending custom energy clashes.",
+    "SHENRON — Adds I want Phantom Beam Blast. Requires an available native custom-tech slot; the wish should be preserved if all four slots are occupied. Technique unlearning is integrated.",
+    "AFTER IMAGE ROTATION — When both passives are learned, successful dodges alternate between After Image and After Image Strike instead of always prioritizing Strike. A single learned passive continues to activate normally.",
+    "RESOURCE FALLBACK — If Strike cannot be afforded and regular After Image is learned, the system attempts the cheaper dodge. Rotation advances only after a successful dodge.",
+    "SHARED COOLDOWN — Both passives retain the four-second armed window and shared 25-second cooldown, preventing consecutive free dodges. Existing resource costs, HyperText names and skill deletion behavior are preserved.",
+    "VALIDATION — Patch integrity and native Wave carrier identification were reported checked. Full Forge compilation, live beam rendering, collision and wish registration remain unverified. Charging copies remain client-local; update both client and server."
+  ]
+},
+    {
+  "tab": "news",
   "tagColor": "#8CEBFF",
   "tagStyle": "gradient:#49A5FF #A88BFF #E596FF #70E6ED",
   "tagBackgroundStyle": "gradient:#0A1732 #1B1744 #2E143E",
