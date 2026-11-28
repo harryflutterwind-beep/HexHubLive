@@ -2,6 +2,32 @@
   "entries": [
     {
   "tab": "news",
+  "tagColor": "#8CEBFF",
+  "tagStyle": "gradient:#49A5FF #A88BFF #E596FF #70E6ED",
+  "tagBackgroundStyle": "gradient:#0A1732 #1B1744 #2E143E",
+  "date": "2026-11-28",
+  "action": "news",
+  "actionTitle": "Read Update",
+  "tag": "HEX 1.6 / COMBAT ENGINE",
+  "title": "HexColorText — 1.6 Development: Technique and Combat Updates",
+  "bannerTitle": "CUSTOM TECHNIQUES / RGB / COMBAT",
+  "summary": "Ten recent development changes covering defensive passives, native technique integration, colors, clashes and standalone spatial effects.",
+  "actionSubtitle": "DEVELOPMENT BUILD / NOVEMBER 28",
+  "details": [
+    "01 — DEFENSIVE PASSIVES: Ki Deflection, Perfect Guard and Flash Counter gained native skill progression, combat corrections, diagnostics and cooldown shelf integration. User confirmed the passives working.",
+    "02 — UNIVERSAL KI DEFLECTION: Removed single native type restriction and added energy damage classification for custom techniques. Interception is not true projectile reflection.",
+    "03 — TECHNIQUE REGISTRY AND MASTERY: Consolidated release dispatch, added size milestones and additional Phantom copies at mastery levels 5 and 10.",
+    "04 — ENERGY CLASHES: Added initial Blackhole absorption, Dragon Fist penetration and experimental custom/custom contact struggles. Full sustained native/custom beam struggles remain pending; Black Coffin changes skipped.",
+    "05 — TECHNIQUE CUSTOMIZATION: Added post-wish editor, saved HEX and rainbow colors, native palette fallback and animated HUD tinting.",
+    "06 — STARDUST AND CHARGING: Added prismatic star and native charging RGB hook. Purple charge was reported after earlier patches; latest native fix still requires verification.",
+    "07 — ADMINISTRATION: Added technique give, remove, givelvl, first-empty-slot selection and color commands while preserving existing upgrades.",
+    "08 — ALL DRAGON WISHES: Connected six additional technique IDs to Shenron, Porunga and Ultimate Shenron, with color and native progression integration.",
+    "09 — SPATIAL ENGINE PART 1: Replaced Celestial Lance and Void Severance wrappers with piercing lance, traveling crescent and lingering rift mechanics. User reported the result looked good.",
+    "10 — SPATIAL ENGINE PART 2: Added Dimensional Barrage portal emitters and Phantom Aegis clone barrier with finite native projectile interception. Source changes are uncompiled and require live testing. Astral Cataclysm and Singularity Reversal remain prototypes."
+  ]
+},
+    {
+  "tab": "news",
   "tagColor": "#C8A6FF",
   "tagStyle": "gradient:#7955FF #C58CFF #FFFFFF #55DFFF",
   "tagBackgroundStyle": "gradient:#100D29 #28143F #142A45",
