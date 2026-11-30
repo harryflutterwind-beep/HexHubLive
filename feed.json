@@ -3,6 +3,33 @@
     {
   "tab": "news",
   "tagColor": "#8CEBFF",
+  "tagStyle": "gradient:#cb190F #cbeF3F #AC92FF #7AE6ED",
+  "tagBackgroundStyle": "gradient:#0A1732 #1B1744 #2E143E",
+  "date": "2026-11-30",
+  "action": "news",
+  "actionTitle": "Read Update",
+  "tag": "HEX 1.6 / CUSTOM CHARGING",
+  "title": "HexColorText — 1.6 Development: Universal Custom Charging",
+  "bannerTitle": "CUSTOM CHARGING / DRAGON WISHES / CELESTIAL LANCE",
+  "summary": "Native charging visuals replaced for all 18 registered custom techniques, rainbow restored, and follow-up dragon wish and lance fixes prepared for testing.",
+  "actionSubtitle": "DEVELOPMENT BUILD / NOVEMBER 30",
+  "details": [
+    "01 — NATIVE CHARGE DISPATCHER: Replaced the original JRMCore charging model for registered custom techniques using the V4 renderer dispatcher. Native charge speed, Ki cost, release and cooldown remain unchanged; normal techniques retain native visuals.",
+    "02 — UNIVERSAL CUSTOM CHARGING: Added 18 registered charging profiles using reusable geometry. All 18 custom charging animations were confirmed working in-game.",
+    "03 — SPATIAL TECHNIQUES: Dimensional Barrage forms rotating portals; Celestial Lance forges a spear; Void Severance forms a flat spatial crescent; Astral Cataclysm forms a constellation; Phantom Aegis creates spectral guards; Singularity Reversal compresses a gravity core.",
+    "04 — EARLIER CUSTOM TECHNIQUES: Added dedicated Blackhole, Stardust Breaker, Phantom Step and Phantom Beam Blast charging visuals.",
+    "05 — DRAGON FIST AND BLACK COFFIN: Added dragon-coil visuals for all four Dragon Fist variants and progressive seal formations for all four Black Coffin profiles. Existing incantation logic retained.",
+    "06 — RAINBOW AND HEX COLORS: Isolated the existing RGB hooks from experimental replacement code; rainbow charging confirmed restored. Custom charging uses native progress and the existing color resolver.",
+    "07 — HEXHUB CLEANUP: Removed the duplicate Technique Library entry from the older blue HexHub; retained it in the curved Main Hub.",
+    "08 — DRAGON WISH PARITY (TEST PENDING): Added missing Black Coffin, Grapple and Dragon Fist family choices to Ultimate Shenron. All three dragons share progressive family unlocks, including the fourth Black Coffin evolution tier.",
+    "09 — ULTIMATE WISH COLOR PICKER (TEST PENDING): Keep the original wish carousel while choosing a technique color and forward authoritative remaining-wish state to it. Save, default, close and Escape return to the remaining wish if available.",
+    "10 — CELESTIAL LANCE PIERCING (TEST PENDING): Added swept collision detection and up to 64 distinct eligible targets per cast, preserving terrain checks, energy clashes and the shared damage pipeline.",
+    "11 — NEXT: Gem Set Resonance foundation. Legacy combinations will use lightweight stat bonuses; selected special and advanced sets will reuse existing effects. Remote-player custom charge visuals remain pending."
+  ]
+},
+    {
+  "tab": "news",
+  "tagColor": "#8CEBFF",
   "tagStyle": "gradient:#49A5FF #A88BFF #E596FF #70E6ED",
   "tagBackgroundStyle": "gradient:#0A1732 #1B1744 #2E143E",
   "date": "2026-11-28",
