@@ -2,6 +2,35 @@
   "entries": [
     {
   "tab": "news",
+  "tagColor": "#A8FFE0",
+  "tagStyle": "gradient:#55F7C0 #E6FFF7 #FFCA70 #FF668C",
+  "tagBackgroundStyle": "gradient:#082C32 #123C38 #472038",
+  "date": "2026-12-02",
+  "action": "news",
+  "actionTitle": "Read Update",
+  "tag": "HEX 1.6 / RESONANCE & WINTER",
+  "title": "HexColorText — 1.6 Development: Gem Set Resonance & Winter Update",
+  "bannerTitle": "GEM SET RESONANCE / COMBAT BONUSES / DECEMBER",
+  "summary": "39 resonance combinations, native attribute bonuses, ten special procs, custom cooldown icons and December seasonal visuals.",
+  "actionSubtitle": "DEVELOPMENT BUILD / DECEMBER 2",
+  "details": [
+    "01 — GEM SET RESONANCE: Registered 39 combinations: 18 lightweight legacy sets, 12 special two-piece sets and nine advanced three-piece sets. Equipped sockets determine activation; overlapping sets prioritize advanced combinations.",
+    "02 — FIXED BONUSES: Removed automatic gem-generation scaling. Resonance combinations now use fixed percentages; existing gem types and socket data remain intact.",
+    "03 — NATIVE ATTRIBUTES: Added named Gem Resonance percentage modifiers through NPCDBC for Strength, Dexterity, Constitution, Willpower and Spirit. Bonuses are removed when qualifying equipment is unequipped.",
+    "04 — COMBAT MODIFIERS: Added native Ki damage integration, custom Ki cost reduction and initial melee, defense and recovery modifiers. Removed dedicated resonance Clash Strength bonuses without removing energy clashes. Native Ki efficiency and several additional channels remain pending.",
+    "05 — RECOVERY PROCS: Added Restorative Pulse and Life Bloom, using DBC Body thresholds and resource recovery with persistent cooldowns.",
+    "06 — OFFENSIVE PROCS: Added Gravity Collapse, Celestial Echo, Spatial Fracture and Radiant Burst using confirmed custom Ki hits and existing procedural FX.",
+    "07 — SPECIAL PROCS: Added Phase Shift, Sovereign’s Discharge, Thermal Shock and Spirit Vortex. Ten of twelve special effects now have initial source implementations; live testing continues.",
+    "08 — COOLDOWN SHELF: Added ten individual resonance cooldown icons and synchronized timers using the existing HUD shelf. Equipment swaps do not reset cooldowns.",
+    "09 — HYPERTEXT LORE: Added a dedicated resonance page, themed set and gem colors, socket icon tokens, fixed stat percentages and split trigger, effect and cooldown descriptions. Normal activation odds are hidden.",
+    "10 — PROC TEST MODE: Temporarily guarantees activation on eligible events while retaining cooldowns and equipment requirements. Normal odds can be restored with -Dhex.resonance.test=false.",
+    "11 — DECEMBER WINTER THEME (CONFIRMED): Added frosted tooltips with festive sprites and seasonal snowfall across Forge loading, title menu, pre-game menus and terrain loading. Effects are December-only.",
+    "12 — TECHNIQUE LIBRARY AND WISHES: Allowed duplicate custom technique builds in active slots and storage. Ultimate Shenron color-picker return flow confirmed working; independent per-copy custom colors remain pending.",
+    "13 — NEXT: Finish Infernal Finale, Darkflame Eruption, nine advanced procs, additional event triggers and native modifier integrations. Asura fixes, Haki slash refinements and final wishes remain on the 1.6 roadmap."
+  ]
+},
+    {
+  "tab": "news",
   "tagColor": "#8CEBFF",
   "tagStyle": "gradient:#cb190F #cbeF3F #AC92FF #7AE6ED",
   "tagBackgroundStyle": "gradient:#0A1732 #1B1744 #2E143E",
