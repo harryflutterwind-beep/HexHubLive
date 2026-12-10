@@ -2,6 +2,28 @@
   "entries": [
     {
   "tab": "news",
+  "tag": "1.6 / MASTERY",
+  "tagColor": "#FFD86B",
+  "tagStyle": "gradient:#FFD86B #65F7FF #B46BFF #FFD86B",
+  "tagBackgroundStyle": "gradient:#251B08 #092832 #21103D",
+  "title": "Sword Technique Mastery Wish",
+  "date": "2026-12-10",
+  "bannerTitle": "THE PATH TO MASTERY",
+  "summary": "Expanded Dragon Ball rewards with a new wish focused on Sword Style progression and individual Haki technique mastery.",
+  "action": "none",
+  "actionTitle": "Read Changes",
+  "actionSubtitle": "Dragon Wishes / Sword Mastery",
+  "details": [
+    "Added a new Sword Technique Mastery wish to Shenron, Porunga and Ultimate Shenron.",
+    "Grants Sword Style EXP alongside individual experience for every previously unlocked Haki technique.",
+    "Higher-tier dragons provide greater mastery rewards.",
+    "Supports automatic mastery advancement and existing banked EXP progression.",
+    "Locked techniques do not receive individual mastery experience.",
+    "Preserved the existing rare Greater Haki and Sword EXP wish."
+  ]
+},
+    {
+  "tab": "news",
   "tag": "1.6 / SWORD EVOLUTION",
   "tagColor": "#65F7FF",
   "tagStyle": "gradient:#65F7FF #35FF9A #B46BFF #FF315D #FFD86B #65F7FF",
