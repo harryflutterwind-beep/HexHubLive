@@ -13,7 +13,7 @@
   "action": "none",
   "actionTitle": "Read Changes",
   "actionSubtitle": "Temporal Combat / Divine Training / Server Stability",
-  "details":[
+  "details": [
     "Added Time Stop as an independent native learnable skill with six progression levels.",
     "Added Time Stop charging, active duration and cooldown HUD indicators.",
     "Added native Time Stop charging and activation animations compatible with JBRA.",
