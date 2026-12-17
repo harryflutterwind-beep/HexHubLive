@@ -12,7 +12,7 @@
   "summary": "Introducing native Time Stop, Garjetsu's discoverable residence, modern furniture, and dedicated-server compatibility improvements.",
   "action": "none",
   "actionTitle": "Read Changes",
-  "actionSubtitle": "Temporal Combat / Divine Training / Server Stability"
+  "actionSubtitle": "Temporal Combat / Divine Training / Server Stability",
   "details":[
     "Added Time Stop as an independent native learnable skill with six progression levels.",
     "Added Time Stop charging, active duration and cooldown HUD indicators.",
