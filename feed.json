@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+  "date": "2026-12-30",
+  "version": "1.6",
+  "title": "Divine Trials & Temporal Dominion",
+  "changes": [
+    "Implemented native Garjetsu master rank-up trials.",
+    "Added friendship-based trial readiness notifications.",
+    "Integrated Cell Games Arena discovery and trial teleportation.",
+    "Added player-scaled Garjetsu combat statistics and aggression.",
+    "Added randomized Super Saiyan 3 and Super Saiyan 4 transformations.",
+    "Added initial NPC-compatible HexHaki and custom Ki attacks.",
+    "Added native JRMCore Ki projectile casting for NPCs.",
+    "Added temporary Yoru manifestation for Garjetsu's sword techniques.",
+    "Introduced Garjetsu's Armament, Ryuo and Conqueror Haki rendering.",
+    "Introduced the HexNpcCombatAPI scripting interface.",
+    "Repainted the Masters and Friendship interface.",
+    "Improved master portrait positioning and selection outlines.",
+    "Verified Time Stop multiplayer overlays, stored damage, custom attack suspension and energy clash resumption.",
+    "Added an expanding temporal shockwave matching the Time Stop skill radius."
+  ]
+},
+    {
   "tab": "news",
   "tag": "1.6 / Final Patch 2",
   "tagColor": "#B8C9FF",
