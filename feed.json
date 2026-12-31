@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+  "tab": "news",
+  "tag": "HEX 1.6",
+  "tagColor": "#FFD77A",
+  "title": "Divine Trials & Advanced NPC Combat",
+  "date": "2026-12-31",
+  "bannerTitle": "DIVINE TRIALS",
+  "summary": "Expanded Garjetsu's combat abilities, cinematic transformations and administrative controls.",
+  "action": "news",
+  "actionTitle": "Read Update",
+  "actionSubtitle": "Full notes",
+  "details": [
+    "Added Garjetsu's cinematic entrance with temporary invulnerability.",
+    "Added form-specific aura colors and lightning effects.",
+    "Added aura effects to the SSJ5 transformation and teleportation cinematic.",
+    "Added an administrator command to preview Garjetsu's transformation.",
+    "Added NPC-compatible Blackhole and Stardust Breaker attacks.",
+    "Added reactive NPC guarding and counterattacks.",
+    "Expanded the NPC combat scripting API.",
+    "Improved powerful food consumption and regeneration.",
+    "Improved colored bed inventory textures.",
+    "Updated forced residence cleanup to relocate occupying players safely."
+  ]
+},
+    {
     "tab": "news",
     "tag": "1.6 / DIVINE EVOLUTION",
     "tagColor": "#FFCF72",
