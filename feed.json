@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+  "tab": "Tweaks/",
+  "tag": "HEX 1.6",
+  "tagColor": "#FFD77A",
+  "title": "Residence Reset & Aura Polish",
+  "date": "2026-12-31",
+  "bannerTitle": "DIVINE TRIALS",
+  "summary": "Improved forced residence restoration and trial aura activation.",
+  "action": "news",
+  "actionTitle": "Read Update",
+  "actionSubtitle": "Full notes",
+  "details": [
+    "Improved forced Garjetsu residence cleanup.",
+    "Added bypass support for ordinary modified block checks.",
+    "Retained safe player relocation and inventory safeguards.",
+    "Removed permanently active auras during Divine Trials.",
+    "Limited aura activation to charging and cinematic sequences.",
+    "Improved secondary NPCDBC aura registry resolution.",
+    "Isolated secondary aura rendering failures from primary auras."
+  ]
+},
+    {
   "tab": "news",
   "tag": "HEX 1.6",
   "tagColor": "#FFD77A",
