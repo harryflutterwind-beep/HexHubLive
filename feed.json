@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "tab": "news",
+      "tag": "1.6 / DIVINE ASCENSION",
+      "tagColor": "#FFB8F4",
+      "tagStyle": "gradient:#FF60CA #A277FF #65E7FF #FFFFFF #FF60CA",
+      "tagBackgroundStyle": "gradient:#180A2B #48183F #24305F #102B40",
+      "title": "Native NPCDBC Bridge — Experimental Visual Integration",
+      "date": "2027-01-01",
+      "bannerTitle": "DIVINE ASCENSION / NATIVE VISUALS",
+      "summary": "Development update for Garjetsu's native NPCDBC aura, particle and outline compatibility. Outline silhouette corrections remain under testing.",
+      "action": "none",
+      "actionTitle": "Read Changes",
+      "actionSubtitle": "NPCDBC / DBC / JBRA — Development test",
+      "details": [
+        "Added a compatibility adapter for native NPCDBC aura rendering on Garjetsu's custom entity.",
+        "Integrated registered form and aura definitions, secondary aura effects, lightning and native 2D particles.",
+        "Native aura and 2D particle rendering have been confirmed in game.",
+        "Integrated Revamp Aura and outline preferences with experimental legacy aura support.",
+        "Added native bloom processing to the experimental outline renderer.",
+        "Pass 9M attempts to correct oversized outline geometry through alpha-tested silhouette masking and reduced expansion.",
+        "Exact outline parity, full shared DBC/JRMCore attributes and additional NPC combat integrations remain under development."
+      ]
+    },
+    {
   "tab": "Tweaks/",
   "tag": "HEX 1.6",
   "tagColor": "#FFD77A",
