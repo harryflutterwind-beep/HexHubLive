@@ -1834,7 +1834,7 @@
     "Stabilized Survival charge visual behavior so charge effects do not desynchronize as easily from the actual attack.",
     "Moved Survival NPC energy attacks toward real DBC/JRMCore Ki projectile paths instead of relying only on simulated substitutes."
   ]
-}
+},
     {
   "tab": "news",
   "tag": "SURVIVAL",
@@ -2296,7 +2296,7 @@
     "Added weapon tooltip lines showing the current Haki Edge sword skill bonus and active Haki damage bonus.",
     "Fixed a Pound Phoenix compile issue caused by mismatched method capitalization in the configurable technique balance pass."
   ]
-}
+},
 {
   "tab": "news",
   "tag": "HAKI + ORBS",
