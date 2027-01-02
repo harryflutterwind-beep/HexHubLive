@@ -2,6 +2,29 @@
   "entries": [
     {
       "tab": "news",
+      "tag": "1.6 / ADAPTIVE DIVINITY",
+      "tagColor": "#FFD78E",
+      "tagStyle": "gradient:#FFD78E #FF79C8 #A38BFF #65E7FF",
+      "tagBackgroundStyle": "gradient:#27152B #47233D #192B4A",
+      "title": "Divine Trials — Adaptive DBC Stat Scaling",
+      "date": "2027-01-02",
+      "bannerTitle": "DIVINE TRIALS / ADAPTIVE COMBAT",
+      "summary": "Garjetsu scales health, attack, Ki damage, defense and Ki capacity against native challenger stats and optional server-script buffs.",
+      "action": "none",
+      "actionTitle": "Read Changes",
+      "actionSubtitle": "Pass 9O.1 / Development test",
+      "details": [
+        "Uses NPCDBC/JRMCore effective combat stat readers, including applicable native form and registered bonus output.",
+        "Reads native maximum Body and Ki, including applicable Gem Resonance and God Ki bonuses without applying those bonuses twice.",
+        "Adds independent NPC defense with bounded mitigation and retains existing trial difficulty multipliers.",
+        "Refreshes scaling every 40 ticks and retains peak stats for the current encounter while preserving health and Ki fractions.",
+        "Adds named script-only scaling bonus registration and shared stat snapshot queries for server encounters.",
+        "Preserves the current nonlethal Body damage cap policy, entrance pressure effect and transformation cinematics.",
+        "Java 8 syntax and isolated scaling tests passed; complete Forge compilation, actual modded stat output and live trial balance remain under testing."
+      ]
+    },
+    {
+      "tab": "news",
       "tag": "1.6 / DIVINE COMBAT",
       "tagColor": "#FFD78E",
       "tagStyle": "gradient:#FFD78E #FF79C8 #A38BFF #65E7FF",
