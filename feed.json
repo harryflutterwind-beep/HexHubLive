@@ -2,6 +2,28 @@
   "entries": [
     {
       "tab": "news",
+      "tag": "1.6 / DIVINE COMBAT",
+      "tagColor": "#FFD78E",
+      "tagStyle": "gradient:#FFD78E #FF79C8 #A38BFF #65E7FF",
+      "tagBackgroundStyle": "gradient:#27152B #47233D #192B4A",
+      "title": "Divine Trials — NPC Combat Resource Foundation",
+      "date": "2027-01-02",
+      "bannerTitle": "DIVINE TRIALS / COMBAT FOUNDATION",
+      "summary": "Separates Garjetsu’s combat resources from the challenger and establishes reusable NPC-owned Ki accounting.",
+      "action": "none",
+      "actionTitle": "Read Changes",
+      "actionSubtitle": "Pass 9O / Development test",
+      "details": [
+        "Confirmed the base-form entrance pressure visual in game.",
+        "Extracted independent NPC Ki capacity, spending and recovery into a reusable resource class.",
+        "Centralized trial stat snapshots from existing DBC/NPCDBC player readers, retaining current scaling.",
+        "Added server-side scripting queries for trial Ki, maximum Ki, melee and Ki damage.",
+        "Preserved entrance effects, nonlethal trial damage, current attack costs and transformation visuals.",
+        "Full native NPC attribute integration, Time Stop and broader entity support remain pending; live testing of this patch is required."
+      ]
+    },
+    {
+      "tab": "news",
       "tag": "1.6 / DIVINE ASCENSION",
       "tagColor": "#FFB8F4",
       "tagStyle": "gradient:#FF60CA #A277FF #65E7FF #FFFFFF #FF60CA",
